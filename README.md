@@ -1,4 +1,4 @@
-# Vector Shift
+# Vector Shift 
 
 A visual pipeline builder that lets you create, connect, and analyze workflows.
 
